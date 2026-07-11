@@ -1,0 +1,6 @@
+{
+  "name": "wetheiclicks",
+  "description": "Premium visual engineering studio portal for photography, cinematic reels, automated booking, and creator management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
